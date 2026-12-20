@@ -1,0 +1,6 @@
+{
+  "name": "Princess Arts 12th Class Batch",
+  "description": "Bihar Board Class 12th Arts complete study app with all 7 subjects, chapter-wise video classes, online tests with instant results, live doubt classes, notes, model papers, and previous year questions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
